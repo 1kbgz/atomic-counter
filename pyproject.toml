@@ -139,6 +139,7 @@ verbose = true
 abi3 = true
 module = "atomic_counter"
 path = "."
+env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 
 [tool.hatch.build.targets.sdist]
 packages = [
